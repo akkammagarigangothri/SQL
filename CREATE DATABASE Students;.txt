@@ -1,0 +1,25 @@
+/*CREATE DATABASE Students;*/
+/*use Students;*/
+/*CREATE TABLE Student_details(Name VARCHAR(100) NOT NULL,
+roll int PRIMARY KEY,marks DOUBLE NOT NULL);*/
+/*desc Student_details;*/
+/*INSERT INTO Student_details(name,roll,marks)VALUES
+('ganga',507,100),('harshi',596,100);*/
+/*select * from Student_details;*/
+/*use Students;*/
+/*select * from Student_details;*/
+/*use jdbc_student_db;*/
+/*INSERT INTO jdbc_student_db(name,email,age,course)VALUES
+('ganga','gmail',20,'cse'),('harshi','gamail',10,'java');*/
+/*select * from jdbc_student_db;*/
+/*CREATE DATABASE clg_db;*/
+/*use clg_db;*/
+/*CREATE TABLE clg_DB(id int,name VARCHAR(100),
+age int ,marks Decimal(5,2));*/
+/*desc clg_DB;*/
+/*INSERT INTO clg_DB(id,name,age,marks)VALUES
+(1,'ganga',19,100),(2,'chinni',19,100);*/
+/*select * from clg_DB;*/
+/*select name,marks from clg_DB;*-- 
+/*use clg_DB;*/
+UPDATE clg_DB SET marks=99 WHERE id=1;
