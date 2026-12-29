@@ -1,0 +1,106 @@
+-- /*CREATE DATABASE Students;*/
+-- /*use Students;*/
+-- /*CREATE TABLE Student_details(Name VARCHAR(100) NOT NULL,
+-- roll int PRIMARY KEY,marks DOUBLE NOT NULL);*/
+-- /*desc Student_details;*/
+-- /*INSERT INTO Student_details(name,roll,marks)VALUES
+-- ('ganga',507,100),('harshi',596,100);*/
+-- /*select * from Student_details;*/
+-- /*use Students;*/
+-- /*select * from Student_details;*/
+-- /*use jdbc_student_db;*/
+-- /*INSERT INTO jdbc
+-- _student_db(name,email,age,course)VALUES
+-- ('ganga','gmail',20,'cse'),('harshi','gamail',10,'java');*/
+-- /*select * from jdbc_student_db;*/
+-- /*CREATE DATABASE clg_db;*/
+-- /*use clg_db;*/
+-- /*CREATE TABLE clg_DB(id int,name VARCHAR(100),
+-- age int ,marks Decimal(5,2));*/
+-- /*desc clg_DB;*/
+-- /*INSERT INTO clg_DB(id,name,age,marks)VALUES
+-- (1,'ganga',19,100),(2,'chinni',19,100);*/
+-- /*select * from clg_DB;*/
+-- /*select name,marks from clg_DB;*-- 
+-- /*use clg_DB;*/
+-- /*UPDATE clg_DB SET marks=99.0 WHERE id=1;*/
+-- /*select * from clg_DB;*/
+-- /*SET SQL_SAFE_UPDATES=0;*/
+-- /*UPDATE clg_DB SET marks=99.0 WHERE id=1;*/
+-- /*select * from clg_DB;*/
+-- /*DELETE FROM clg_DB WHERE id=1;*/
+-- /*select * from clg_DB;*/
+-- /*ALTER TABLE clg_DB ADD email VARCHAR(100);*/
+-- /*select * from clg_DB;*/
+-- /*ALTER TABLE clg_DB MODIFY name VARCHAR(50);*/
+-- /*desc clg_DB;*/
+-- /*ALTER TABLE clg_DB RENAME COLUMN name TO student_name;*/
+-- /*desc clg_DB;*/
+-- /*ALTER TABLE clg_DB DROP COLUMN email;*/
+-- /*select * from clg_DB;*/
+-- /*TRUNCATE TABLE clg_DB;*/
+-- /*select * from clg_DB;*/
+-- /*DROP TABLE clg_DB;*/
+-- /*select * from clg_DB;*/
+-- /*SET SQL_SAFE_UPDATES=1;*/
+-- /*CREATE DATABASE CompanyDB;*/
+-- use CompanyDB;
+-- CREATE TABLE Employee(empoyee_id INT PRIMARY KEY,name VARCHAR(50),
+-- age INT,salary DECIMAl(10,2),department VARCHAR(50)
+-- );
+-- INSERT INTO Employee VALUES(101,'ganga',20,30000,'IT'),
+-- (102,'chinni',28,35000,'HR'),
+-- (103,'renu',20,20000,'MANAGER');
+-- select * from Employee;
+-- UPDATE Employee SET salary=25000 WHERE empoyee_id=101;
+-- /*select * from Employee;*/
+-- /*use CompanyDB;*/
+-- SET SQL_SAFE_UPDATES=1;
+-- DELETE FROM Employee WHERE empoyee_id=103;
+-- ALTER TABLE Employee ADD email VARCHAR(50);
+-- ALTER TABLE Employee MODIFY email VARCHAR(50);
+-- ALTER TABLE Employee RENAME COLUMN name to Employee_name;
+-- ALTER TABLE Employee DROP COLUMN email;
+-- TRUNCATE TABLE Employee;
+-- DROP TABLE Employee;
+-- select * from Employee;
+-- CREATE TABLE Person(
+-- person_id INT PRIMARY KEY,name VARCHAR(20));
+-- CREATE TABLE Passport(
+-- passport_id INT PRIMARY KEY,passport_number VARCHAR(20),
+-- person_id INT UNIQUE,FOREIGN KEY (person_id)
+-- REFERENCES Person(person_id));
+-- INSERT INTO Person VALUES(1,'ganga'),(2,'Priya');
+-- INSERT INTO Passport VALUES(101,'IND1234',1);
+-- select * from Passport
+-- ;
+-- -- CREATE TABLE Student(student_id INT,name VARCHAR(50),
+-- email VARCHAR(100) UNIQUE);
+-- -- INSERT INTO Student
+-- -- VALUES(101,'mokshi','mokshi@gmial.com');
+-- -- INSERT INTO Student
+-- -- VALUES(102,'Priya','chinni@gmail.com');
+-- -- CREATE TABLE Employee(emp_id INT PRIMARY KEY,
+-- emp_name VARCHAR(50),city VARCHAR(50) DEFAULT 'Bangalore'
+-- -- );
+
+ -- INSERT INTO Employee(emp_id,emp_name)VALUES
+ -- (101,'ganga');
+ -- CREATE DATABASE DB;
+-- use DB;
+-- CREATE TABLE Department(dept_id INT PRIMARY KEY,
+-- dept_name VARCHAR(50));
+ -- CREATE TABLE Employee(emp_id INT PRIMARY KEY,
+--    emp_name VARCHAR(50),salary DECIMAL(10,2),
+--  dept_id INT,FOREIGN KEY(dept_id) REFERENCES Department(dept_id)
+--  );
+ -- INSERT INTO Department VALUES(10,'IT'),
+--  (20,'HR'),
+--  (30,'Finance');
+-- INSERT INTO Employee VALUES
+-- (101,'ganga',10000,10),
+--  (102,'akshi',20000,20),
+-- (103,'moksh',30000,30);
+-- select * from Employee;
+SELECT e.emp_name,d.dept_name FROM Employee e JOIN Department d
+ON e.dept_id=d.dept_id;
